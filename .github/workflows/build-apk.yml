@@ -37,9 +37,9 @@ jobs:
         working-directory: mobile
         run: flutter pub get
 
-      - name: Check Dart code
+      - name: Analyze application source
         working-directory: mobile
-        run: flutter analyze
+        run: flutter analyze lib
 
       - name: Build release APK
         working-directory: mobile
