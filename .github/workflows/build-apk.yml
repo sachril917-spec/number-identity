@@ -1,3 +1,4 @@
+
 name: Build NUMBER IDENTITY APK
 
 on:
@@ -38,7 +39,7 @@ jobs:
         run: flutter pub get
 
       - name: Analyze application source
-  working-directory: mobile
+        working-directory: mobile
         run: flutter analyze lib --no-fatal-infos
 
       - name: Build release APK
